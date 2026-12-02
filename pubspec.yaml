@@ -1,0 +1,5 @@
+name: almowasat_hospital
+description: نظام مشفى المواساة - تخصصات وأطباء ومرضى
+version: 1.0.0
+environment:
+  sdk: ^3.0.0
